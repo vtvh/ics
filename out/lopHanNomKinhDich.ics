@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//haivtv//Hán Nôm & Kinh Dịch 2026//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lớp Hán Nôm & Kinh Dịch
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VTIMEZONE
+TZID:Asia/Ho_Chi_Minh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:+07
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Lớp Hán Nôm Công giáo (Thứ Tư)
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261216T150000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261216T164500
+DTSTAMP:20261211T000000Z
+UID:han-nom-wed-2026@haivtv.com
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DESCRIPTION:Ủy ban Văn hóa - Thông báo khai giảng năm 2026.\nĐă
+ ng ký: gửi tin nhắn qua chị Thủ quỹ của Ủy ban Văn hóa\, 
+ chị Têrêsa Nguyễn Thị An Hải - 0915161737.\nNguồn: https://hdg
+ mvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-lop-han-nom-con
+ g-giao-va-lop-kinh-dich-nam-2026
+LOCATION:Trung tâm mục vụ Đaminh – Ba Chuông
+URL:https://hdgmvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-
+ lop-han-nom-cong-giao-va-lop-kinh-dich-nam-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lớp Hán Nôm Công giáo (Thứ Bảy)
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261219T090000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261219T110000
+DTSTAMP:20261211T000000Z
+UID:han-nom-sat-2026@haivtv.com
+RRULE:FREQ=WEEKLY;BYDAY=SA
+DESCRIPTION:Ủy ban Văn hóa - Thông báo khai giảng năm 2026.\nĐă
+ ng ký: gửi tin nhắn qua chị Thủ quỹ của Ủy ban Văn hóa\, 
+ chị Têrêsa Nguyễn Thị An Hải - 0915161737.\nNguồn: https://hdg
+ mvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-lop-han-nom-con
+ g-giao-va-lop-kinh-dich-nam-2026
+LOCATION:Trung tâm mục vụ Đaminh – Ba Chuông
+URL:https://hdgmvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-
+ lop-han-nom-cong-giao-va-lop-kinh-dich-nam-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lớp Kinh Dịch
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261218T150000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261218T164500
+DTSTAMP:20261211T000000Z
+UID:kinh-dich-fri-2026@haivtv.com
+RRULE:FREQ=WEEKLY;BYDAY=FR
+DESCRIPTION:Ủy ban Văn hóa - Thông báo khai giảng năm 2026.\nĐă
+ ng ký: gửi tin nhắn qua chị Thủ quỹ của Ủy ban Văn hóa\, 
+ chị Têrêsa Nguyễn Thị An Hải - 0915161737.\nNguồn: https://hdg
+ mvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-lop-han-nom-con
+ g-giao-va-lop-kinh-dich-nam-2026
+LOCATION:Trung tâm mục vụ Đaminh – Ba Chuông
+URL:https://hdgmvietnam.com/chi-tiet/uy-ban-van-hoa--thong-bao-khai-giang-
+ lop-han-nom-cong-giao-va-lop-kinh-dich-nam-2026
+END:VEVENT
+END:VCALENDAR
